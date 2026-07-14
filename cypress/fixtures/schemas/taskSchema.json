@@ -1,0 +1,26 @@
+{
+    "type": "object",
+    "properties": {
+        "tasks": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": { "type": "string" },
+                    "title": { "type": "string" },
+                    "status": { "type": "string" },
+                    "priority": { "type": "string" },
+                    "dueDate": { "type": "string" },
+                    "projectId": { "type": "string" }
+                },
+            "required": ["id", "title", "status", "priority", "projectId"]
+            }
+        },
+        "total": { "type": "number" },
+        "page": { "type": "number" },
+        "limit": { "type": "number" },
+        "totalPages": { "type": "number" }
+    },
+    "required": ["tasks", "total", "page", "limit", "totalPages"],
+    "additionalProperties": true
+}
