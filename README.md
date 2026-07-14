@@ -2,7 +2,7 @@
 
 <h3 align="center">Scalable Architecture for API and Front-End Testing with Cypress and Cucumber</h3>
 
-![Tested Application Part 1](![alt text](image.png))
+![alt text](image.png)
 <br>
 
 ## 💻 Project Overview
